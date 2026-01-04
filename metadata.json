@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Pizza Vienna - Gourmet Experience",
+  "description": "A high-end, AI-powered pizza ordering platform with a modern UI, interactive menu, and smart recommendations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
